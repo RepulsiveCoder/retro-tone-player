@@ -6,7 +6,7 @@
 **Author:** Abdullah Ibne Alam <br />
 **Date:** February 22, 2005 <br />
 **Built with:** Macromedia Flash MX & ActionScript <br />
-**Live Demo:** [🔗 https://demo.repulsivecoder.pro/retro-tone-player/](https://demo.repulsivecoder.pro/retro-tone-player/)
+**Live Demo:** [🔗 https://showcase.repulsivecoder.pro/retro-tone-player/](https://showcase.repulsivecoder.pro/retro-tone-player/)
 
 ---
 
