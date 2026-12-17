@@ -38,10 +38,12 @@ require_once('core.php');
 			<div class="window center" style="max-width: 1024px; margin-left: auto; margin-right: auto;">
 				<h3>RetroTone Player <span id="playerSongTitle"><?php echo !empty($songTitle) ? ' - '.$songTitle : ''; ?></span><small class="grey"></small></h3>
 				<div class="playerAndPlayListContainer">
-					<div class="player">
-						<object>
-							<embed id="flashPlayer" src="<?php echo $src; ?>" width="700" height="520" autoplay="on" />
-						</object>
+					<div>
+						<div style="width: 100%; aspect-ratio: 70/52;">
+							<object>
+								<embed id="flashPlayer" src="<?php echo $src; ?>" style="width: 100%; height: 100%;" autoplay="on" />
+							</object>
+						</div>
 						<div class="window" style="margin-bottom: 0">Thanks to <a href="https://ruffle.rs/">https://ruffle.rs/</a> for Bringing Back Flash Player Emulator</div>
 					</div>
 					<div class="playList">
