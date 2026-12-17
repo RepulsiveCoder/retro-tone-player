@@ -22,7 +22,7 @@ if (!empty($songs) && $index > count($songs)) {
 	$index = 1;
 }
 
-list ($src, $index, $slug, $pageTitle, $songTitle, $ogImage) = processSongs($songs, $index, $slug);
+list ($src, $index, $slug, $pageTitle, $songTitle, $ogImage, $pageDescription) = processSongs($songs, $index, $slug);
 
 function processSongs($songs, $index, $slug) {
 	global $pageTitle;
@@ -88,5 +88,7 @@ function processSongs($songs, $index, $slug) {
 		$ogImage = 'assets/og_images/'.$slug.'.png';
 	}
 
-	return [$src, $index, $slug, $pageTitle, $songTitle, $ogImage];
+	$pageDescription = $pageTitle.' - RetroTone Player is a Flash-based mobile ringtone player that brings the early 2000s era of mobile music back to life. It interprets text-based ringtone sequences (for example: 8e2 16c2 8d2 16f2 2e2 8e2 8d2 16e2) and plays them back as real melodies.';
+
+	return [$src, $index, $slug, $pageTitle, $songTitle, $ogImage, $pageDescription];
 }
